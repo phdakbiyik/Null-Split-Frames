@@ -25,7 +25,7 @@ function [G, dGds, D, Eps] = NullG2frame74(r,V,t_val)
 % for a given null split-octonion curve
 %
 % INPUTS:
-%   r : a unit octonionic curve r(t) 
+%   r : a unit split octonionic curve r(t) 
 %   Example r = [r1(t), r2(t), ..., r7(t)];
 %   t_val  : evaluation point for numerical results (e.g., 0)
 %   V = [v1(t), v2(t), ..., v7(t)]
