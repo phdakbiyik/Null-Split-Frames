@@ -97,8 +97,8 @@ To apply the algorithms to your own curve:
 %   D      :  D matrix at t_val
 %   Eps       [eps1,eps2,eps3,eps4,eps5]
 
-[F,dFds, D, Eps] = NullFrenetframe74(r, V, t_val);   % Algorithm 1
-[G, dGds, D, Eps]    = NullG2frame74(r, V, t_val);       % Algorithm 2
+%[F,dFds, D, Eps] = NullFrenetframe74(r, V, t_val);   % Algorithm 1
+%[G, dGds, D, Eps]    = NullG2frame74(r, V, t_val);       % Algorithm 2
 ```
 
 The input curve must be a null curve in R^7_4. See the comments at the top of each file for the full description of inputs and outputs.
