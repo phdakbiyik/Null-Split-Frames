@@ -56,6 +56,24 @@ To apply the algorithms to your own curve:
 %            d/ds[xi(t), n(t), eps1*w1(t),eps2*w2(t),eps3*w3(t),eps4*w4(t),eps5*w5(t)]
 %   D      :  D matrix at t_val
 %   Eps       [eps1,eps2,eps3,eps4,eps5]
+
+
+% Computes the Null G2 frame and its derivative 
+% for a given null split-octonion curve
+%
+% INPUTS:
+%   r : a unit octonionic curve r(t) 
+%   Example r = [r1(t), r2(t), ..., r7(t)];
+%   t_val  : evaluation point for numerical results (e.g., 0)
+%   V = [v1(t), v2(t), ..., v7(t)]
+% OUTPUTS:
+%   G      : 7x7 Null Frenet frame matrix at t_val
+%            [xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
+%   dGds   : derivative matrix dGds at t_val
+%            d/ds[xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
+%   D      :  D matrix at t_val
+%   Eps       [eps1,eps2,eps3,eps4,eps5]
+
 [F,dFds, D, Eps] = NullFrenetframe74(r, V, t_val);   % Algorithm 1
 [G, dGds, D, Eps]    = NullG2frame74(r, V, t_val);       % Algorithm 2
 ```
