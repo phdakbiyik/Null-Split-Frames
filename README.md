@@ -57,7 +57,7 @@ V = [ cos(t), ...
       0, ...
       0, ...
       -sin(4*t)]
-[F,dFds, D, Eps] = NullFrenetframe74(r,V, 0)
+[F,dFds, DF, Eps] = NullFrenetframe74(r,V, 0);
 [G,dGds, D, Eps] = NullG2frame74(r,V, 0)
 ```
 
@@ -75,9 +75,9 @@ To apply the algorithms to your own curve:
 % OUTPUTS:
 %   F      : 7x7 Null Frenet frame matrix at t_val
 %            [xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
-%   dFds   : derivative matrix dFds at t_val
+%   dFeds   : derivative matrix dFeds at t_val
 %            d/ds[xi(t), n(t), eps1*w1(t),eps2*w2(t),eps3*w3(t),eps4*w4(t),eps5*w5(t)]
-%   D      :  D matrix at t_val
+%   DF      :  DF matrix at t_val
 %   Eps       [eps1,eps2,eps3,eps4,eps5]
 
 
