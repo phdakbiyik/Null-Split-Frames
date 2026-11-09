@@ -202,14 +202,3 @@ b7];
 s=vpa(A*B,4)
 end
 
-function out = clean_zero(expr, tol)
-    if nargin < 2
-        tol = 1e-8;
-    end
-    val = double(vpa(expr));
-    if abs(val) < tol
-        out = sym(0);
-    else
-        out = expr;
-    end
-end
