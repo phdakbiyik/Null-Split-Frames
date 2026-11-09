@@ -51,10 +51,11 @@ w10=subs(w1,t,t_val)
 w4=(1/sqrt(2))*(vectorproduct(xi,w1)-vectorproduct(n,w1));
 w4=transpose(w4)
 w40=subs(w4,t,t_val)
-w5=-(1/sqrt(2))*(vectorproduct(xi,w1)+vectorproduct(n,w1));
-w5=transpose(w5)
+
+
+w5=vectorproduct(w2,w4)
 w50=subs(w5,t,t_val)
-% w33=(1/sqrt(2))*(vectorproduct(xi,w4)+vectorproduct(n,w4));
+
 w3=vectorproduct(w1,w2)
 w3=transpose(w3)
 w30=subs(w3,t,t_val)
@@ -93,19 +94,10 @@ ro2=h(dn0,w20)
 dw1=diff(w1,t);
 dw10=subs(dw1,t,t_val);
 
-d1=h(dw10,w20)
 d2=h(dw10,w30)
-d3=h(dw10,w40)
-d4=h(dw10,w50)
 
 
-%% %% dw2
-dw2=diff(w2,t);
-dw20=subs(dw2,t,t_val);
 
-b1=h(dw20,w30)
-b2=h(dw20,w40)
-b3=h(dw20,w50)
 
 
 
@@ -124,12 +116,27 @@ dw40=subs(dw4,t,t_val);
 p=h(dw40,w50)
 
 
-dw400=vpa(-g4*n0-e10*d3*w10+b2*w20+e10*f1*w30+e10*p*w50,5);
-dw40=vpa(dw40,5)
-dw400
-%% dw5
-dw5=diff(w5,t);
-dw50=subs(dw5,t,t_val);
+
+%% Remark
+% Sol taraf - Sağ taraf farkları (0 çıkmalı)
+c=e10
+
+
+
+
+
+d1 =- ((g4 + g5)/sqrt(2));
+
+d3 = (f2 + c/sqrt(2)*(ro2 + g2));
+
+d4 = (f1 + c/sqrt(2)*(ro2 - g2));
+
+b1 = ((g4 + g5)/sqrt(2));
+
+b2 = ((g1 - g3 + ro1)/sqrt(2));
+
+b3 = ((g3 - g1 + ro1)/sqrt(2));
+
 
 
 
