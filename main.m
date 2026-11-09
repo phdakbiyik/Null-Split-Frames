@@ -18,5 +18,10 @@ V = [ cos(t), ...
       0, ...
       0, ...
       -sin(4*t)]
+%Note that when the second function is executed, it overwrites the outputs
+% of the first function; therefore, the two functions must not be 
+% run simultaneously and their outputs should be saved separately
+% before proceeding to the next function.
+
 [F,dFds, D, Eps] = NullFrenetframe74(r,V, 0)
 [G,dGds, D, Eps] = NullG2frame74(r,V, 0)
