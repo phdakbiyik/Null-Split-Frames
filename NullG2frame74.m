@@ -145,7 +145,7 @@ D = [
      g0,      0,   e10*g1,    -g2,      -e10*g3,    -e10*g4    e10*g5;    % xi satırı
      0,     -g0,  e10*ro1,   -ro2,            0,          0,        0;    % n satırı
   -ro1,     -g1,        0,    -d1,      -e10*d2,     -e10*d3,   e10*d4;    % w1 satırı
-  -ro2,     -g2,  -e10*d1,      0,      -e10*b1,    -e10*b2,  -e10*b3;    % w2 satırı
+  -ro2,     -g2,  -e10*d1,      0,      -e10*b1,    -e10*b2,  e10*b3;    % w2 satırı
      0,     -g3,  -e10*d2,     b1,            0,    -e10*f1,   e10*f2;    % w3 satırı
      0,     -g4,  -e10*d3,     b2,       e10*f1,          0,   e10*p;     % w4 satırı
      0,     -g5,  -e10*d4,     b3,       e10*f2,      e10*p,      0       % w5 satırı
