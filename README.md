@@ -127,5 +127,5 @@ This code is released under the MIT License (see `LICENSE`).
 
 ## Contact
 
-Mücahit Akbıyık, Department of Mathematics, Istanbul Beykent University
-mucahitakbiyik@beykent.edu.tr
+Mücahit Akbıyık,  Istanbul Beykent University
+mucahitakbiyik@beykent.edu.tr or makbiyik@outlook.com
