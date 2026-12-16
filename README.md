@@ -122,11 +122,11 @@ If you use this code, please cite both the paper and the archived code:
 
 > M. Akbıyık, J. Alo, S. Yamaç Akbıyık, "Null Spatial Split Octonionic Curves", Mathematics (MDPI), accepted, 2026.
 >
-> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, Null-Split-Frames (v1.0.0), Zenodo, 2026. DOI: 10.5281/zenodo.XXXXXXX
+> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, Null-Split-Frames (v1.0.0), Zenodo, 2026. https://doi.org/10.5281/zenodo.25286560
 
 ## License
 
-This code is released under the MIT License (see `LICENSE`).
+This code is released under the MIT License.
 
 ## Contact
 
