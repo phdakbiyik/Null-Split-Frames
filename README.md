@@ -115,11 +115,14 @@ The comments in each file give the algorithm step and the equation number of the
 
 ## How to cite
 
+## Citation
+
+
 If you use this code, please cite both the paper and the archived code:
 
-> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, Null Spatial Split Octonionic Curves, Mathematics, <Year>. DOI: <paper DOI>
+> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, "Null Spatial Split Octonionic Curves", Mathematics (MDPI), accepted, 2026.
 >
-> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, *null-frames-R74* (v1.0.0), Zenodo, <Year>. DOI: 10.5281/zenodo.XXXXXXX
+> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, Null-Split-Frames (v1.0.0), Zenodo, 2026. DOI: 10.5281/zenodo.XXXXXXX
 
 ## License
 
