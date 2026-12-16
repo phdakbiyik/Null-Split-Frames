@@ -1,4 +1,4 @@
-function [G, dGds, D, Eps] = NullG2frame74(r,V,t_val)
+function [G, dGdt, D, Eps] = NullG2frame74(r,V,t_val)
 % Computes the Null G2 frame and its derivative 
 % for a given null split-octonion curve
 %
@@ -10,7 +10,7 @@ function [G, dGds, D, Eps] = NullG2frame74(r,V,t_val)
 % OUTPUTS:
 %   G      : 7x7 Null Frenet frame matrix at t_val
 %            [xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
-%   dGds   : derivative matrix dGds at t_val
+%   dGdt   : derivative matrix dGds at t_val
 %            d/ds[xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
 %   D      :  D matrix at t_val
 %   Eps       [eps1,eps2,eps3,eps4,eps5]
@@ -27,8 +27,8 @@ n0=vpa(subs(n,t,t_val),5)
 %% w2 at t_val
 
 w2=-transpose(vectorproduct(xi,n))
-w2=simplify(w2,'Steps',500,...
-             'IgnoreAnalyticConstraints',true)
+% w2=simplify(w2,'Steps',500,...
+%              'IgnoreAnalyticConstraints',true)
 w20=subs(w2,t,t_val)
 
 %% w1 at t_val
@@ -110,10 +110,10 @@ f1=h(dw30,w40)
 f2=h(dw30,w50)
 
 
-%% dw4
-dw4=diff(w4,t);
-dw40=subs(dw4,t,t_val);
-p=h(dw40,w50)
+% %% dw4
+% dw4=diff(w4,t);
+% dw40=subs(dw4,t,t_val);
+% p=h(dw40,w50)
 
 
 
@@ -137,6 +137,7 @@ b2 = ((g1 - g3 + ro1)/sqrt(2));
 
 b3 = ((g3 - g1 + ro1)/sqrt(2));
 
+p=-d2-c*g0
 
 
 
@@ -160,7 +161,7 @@ G=vpa([xi0(1),xi0(2),xi0(3),xi0(4),xi0(5),xi0(6),xi0(7);
     w30(1),w30(2),w30(3),w30(4),w30(5),w30(6),w30(7);
     w40(1),w40(2),w40(3),w40(4),w40(5),w40(6),w40(7);
     w50(1),w50(2),w50(3),w50(4),w50(5),w50(6),w50(7)],5)
-dGds=vpa(D*G,6) 
+dGdt=vpa(D*G,6) 
 
 
 end
@@ -202,3 +203,14 @@ b7];
 s=vpa(A*B,4)
 end
 
+% function out = clean_zero(expr, tol)
+%     if nargin < 2
+%         tol = 1e-8;
+%     end
+%     val = double(vpa(expr));
+%     if abs(val) < tol
+%         out = sym(0);
+%     else
+%         out = expr;
+%     end
+% end
