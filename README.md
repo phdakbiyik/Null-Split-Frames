@@ -57,8 +57,8 @@ V = [ cos(t), ...
       0, ...
       0, ...
       -sin(4*t)]
-[F,dFds, DF, Eps] = NullFrenetframe74(r,V, 0);
-[G,dGds, D, Eps] = NullG2frame74(r,V, 0)
+[F,dFdt, DF, Eps] = NullFrenetframe74(r,V, 0);
+[G,dGdt, D, Eps] = NullG2frame74(r,V, 0)
 ```
 
 To apply the algorithms to your own curve:
@@ -76,7 +76,7 @@ To apply the algorithms to your own curve:
 %   F      : 7x7 Null Frenet frame matrix at t_val
 %            [xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
 %   dFeds   : derivative matrix dFeds at t_val
-%            d/ds[xi(t), n(t), eps1*w1(t),eps2*w2(t),eps3*w3(t),eps4*w4(t),eps5*w5(t)]
+%            d/dt[xi(t), n(t), eps1*w1(t),eps2*w2(t),eps3*w3(t),eps4*w4(t),eps5*w5(t)]
 %   DF      :  DF matrix at t_val
 %   Eps       [eps1,eps2,eps3,eps4,eps5]
 
@@ -92,13 +92,13 @@ To apply the algorithms to your own curve:
 % OUTPUTS:
 %   G      : 7x7 Null Frenet frame matrix at t_val
 %            [xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
-%   dGds   : derivative matrix dGds at t_val
-%            d/ds[xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
+%   dGdt   : derivative matrix dGds at t_val
+%            d/dt[xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
 %   D      :  D matrix at t_val
 %   Eps       [eps1,eps2,eps3,eps4,eps5]
 
-%[F,dFds, D, Eps] = NullFrenetframe74(r, V, t_val);   % Algorithm 1
-%[G, dGds, D, Eps]    = NullG2frame74(r, V, t_val);       % Algorithm 2
+%[F,dFdt, D, Eps] = NullFrenetframe74(r, V, t_val);   % Algorithm 1
+%[G, dGdt, D, Eps]    = NullG2frame74(r, V, t_val);       % Algorithm 2
 ```
 
 The input curve must be a null curve in R^7_4. See the comments at the top of each file for the full description of inputs and outputs.
@@ -117,7 +117,7 @@ The comments in each file give the algorithm step and the equation number of the
 
 If you use this code, please cite both the paper and the archived code:
 
-> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, *<Paper title>*, <Journal>, <Year>. DOI: <paper DOI>
+> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, Null Spatial Split Octonionic Curves, Mathematics, <Year>. DOI: <paper DOI>
 >
 > M. Akbıyık, J. Alo, S. Yamaç Akbıyık, *null-frames-R74* (v1.0.0), Zenodo, <Year>. DOI: 10.5281/zenodo.XXXXXXX
 
