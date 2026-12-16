@@ -11,7 +11,7 @@ function [G, dGdt, D, Eps] = NullG2frame74(r,V,t_val)
 %   G      : 7x7 Null Frenet frame matrix at t_val
 %            [xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
 %   dGdt   : derivative matrix dGds at t_val
-%            d/ds[xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
+%            d/dt[xi(t), n(t), w1(t),w2(t),w3(t),w4(t),w5(t)]
 %   D      :  D matrix at t_val
 %   Eps       [eps1,eps2,eps3,eps4,eps5]
 
@@ -118,11 +118,7 @@ f2=h(dw30,w50)
 
 
 %% Remark
-% Sol taraf - Sağ taraf farkları (0 çıkmalı)
 c=e10
-
-
-
 
 
 d1 =- ((g4 + g5)/sqrt(2));
