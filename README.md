@@ -3,7 +3,7 @@
 
 MATLAB implementation of the algorithms in the paper
 
-> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, *<Paper title>*, <Journal>, <Year>. DOI: <paper DOI>
+> M. Akbıyık, J. Alo, S. Yamaç Akbıyık, "Null Spatial Split Octonionic Curves", Mathematics (MDPI), accepted, 2026.
 
 The code computes
 
