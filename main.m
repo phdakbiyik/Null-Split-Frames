@@ -19,6 +19,7 @@ V = [ cos(t), ...
       0, ...
       -sin(4*t)]
 % Run only one of the following at a time:
-
 [F,dFedt, D, Eps] = NullFrenetframe74(r,V, 0)
-[G,dGdt, D, Eps] = NullG2frame74(r,V, 0)
+
+%[F,dFedt, D, Eps] = NullFrenetframe74(r,V, 0)
+%[G,dGdt, D, Eps] = NullG2frame74(r,V, 0) 
