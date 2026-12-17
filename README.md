@@ -31,7 +31,7 @@ No other toolbox or installation is needed.
 The local functions `h` and `vectorproduct` are adapted from [5] (see the paper's reference list). Because they are local functions, they can only be called from inside their file; copy them into a separate file if you want to use them elsewhere.
 
 ## Usage
-To reproduce all results of Section 7 using the algorithms of Section 7, open MATLAB in this folder and run
+To reproduce all results of Section 8 using the algorithms of Section 7, open MATLAB in this folder and run
 
 ```matlab
 main
