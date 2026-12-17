@@ -10,7 +10,7 @@ The code computes
 - the Frenet frame and its curvature functions along a null curve in R^7_4 (**Algorithm 1**), and
 - the G2-frame and its derivative formulas along a null curve in R^7_4 (**Algorithm 2**).
 
-Both algorithms are applied to the curve in **Example 7.1** of the paper.
+Both algorithms are applied to the curve in **Example 1** of the paper.
 
 ## Requirements
 
@@ -25,7 +25,7 @@ No other toolbox or installation is needed.
 |------|-------------|
 | `NullFrenetframe74.m` | Algorithm 1. Main function; the local function `h` (inner product) is defined at the end of the file. |
 | `NullG2frame74.m` | Algorithm 2. Main function; the local functions `h` (inner product) and `vectorproduct` (vector product in R^7_4) are defined at the end of the file. |
-| `main.m` | Runs both algorithms on the curve of Example 7.1 and prints all values reported in Section 7. |
+| `main.m` | Runs both algorithms on the curve of Example 1 and prints all values reported in Section 8. |
 | `README.md` | This file. |
 
 The local functions `h` and `vectorproduct` are adapted from [5] (see the paper's reference list). Because they are local functions, they can only be called from inside their file; copy them into a separate file if you want to use them elsewhere.
