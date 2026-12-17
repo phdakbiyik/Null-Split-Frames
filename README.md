@@ -109,7 +109,7 @@ The input curve must be a null curve in R^7_4. See the comments at the top of ea
 |-------|------|
 | Algorithm 1 | `NullFrenetframe74.m` |
 | Algorithm 2 | `NullG2frame74.m` |
-| Example 7.1, Section 7 | `main.m` |
+| Example 1, Section 8 | `main.m` |
 
 The comments in each file give the algorithm step and the equation number of the paper next to the corresponding lines.
 
